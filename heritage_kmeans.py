@@ -1,7 +1,6 @@
 """
 K-Means Clustering of Heritage Sites by Footfall and Preservation Urgency
-for Digitization Prioritization                              (SIH26063)
-Author: Kanumuri Karthikeya
+for Digitization Prioritization                              
 
 PIPELINE
   STEP 1  Compile features (footfall, accessibility, preservation urgency)
